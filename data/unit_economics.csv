@@ -1,0 +1,15 @@
+metric_category,line_item,baseline_prior_year,intervention_navratri_diwali_2026,delta_or_ratio,notes
+Inventory,Stock Units (Pieces),15,55,+40 new pieces,15 legacy outfits + 40 new modular pieces (2 batches of 20)
+Inventory,Inventory Capital Invested (INR),9000,20000,+11000,Batch 2 (20 pcs) purchased only after WhatsApp pre-bookings
+Utilization,Active Rental Days,11,15,+4 days,15 Navratri peak days alone vs. 11 days across entire prior year
+Revenue,Seasonal Rental Revenue Net of Artist Share (INR),20000,55000,2.75x,Excludes Diwali/post-Diwali rentals and retail saree sales
+Bundle Unit Economics,Total Customer Bundle Price (INR),0,1600,New SKU,Outfit + jewellery + makeup + hairstyle
+Bundle Unit Economics,Boutique Share per Bundle (INR),0,1100,68.75% share,Retained by shop owner
+Bundle Unit Economics,Makeup Artist Share per Bundle (INR),0,500,31.25% share,Paid per client to freelance artist
+Bundle Unit Economics,Optional Custom Styling Add-on (INR),0,200,Upsell,Added on top of 6 standardized looks
+Capacity & Throughput,Artist Evening Capacity (Clients/Evening),0,3,Hard ceiling,Constrained by 7:00 PM Garba start time
+Capacity & Throughput,9-Night Total Artist Slot Capacity,0,27,3 clients x 9 nights,Maximum theoretical bundle slots
+Capacity & Throughput,Bundles Sold in 9 Days,0,20,74.1% utilization,20 of 27 max slots filled
+Retail Expansion,Half-Saree Sets Sold (Units),0,11,100% sell-through,10-12 units sold primarily to younger shoppers
+Retail Expansion,Saree-Over-Lehenga Pieces Sold (Units),0,30,New segment,Sold across Karwa Chauth & Diwali (women 40s-50s)
+Retention,Returning Customers (Owner Estimate),0,25,33.3% repeat rate,25 of 75 total customers re-booked for post-Diwali events
