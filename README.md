@@ -1,7 +1,8 @@
 # 0→1 Festive Apparel Rental Turnaround (Retail Growth & Pricing Strategy)
 0→1 Festive Apparel Rental Turnaround: 40 interviews, modular mix-and-match GTM, and ₹1,600 styling bundle unit economics (2.75x revenue growth)
-> **Data & Artifact Note:** Original merchant records were maintained on physical paper ledgers during the Navratri–Diwali 2026 season. Financial and capacity figures below are reconstructed from verified owner records with all customer PII removed. Visual concept boards in `/assets` were generated via AI to validate modular mix-and-match styling with the boutique owner at zero studio-shoot cost.
-> These AI-generated images are not real photos of the shop's outfits. They only illustrate the mix-and-match idea. Styling ideas came from Instagram and Pinterest.
+
+ **Data & Artifact Note:** Original merchant records were maintained on physical paper ledgers during the Navratri–Diwali 2026 season. Financial and capacity figures below are reconstructed from verified owner records with all customer PII removed. Visual concept boards in `/assets` were generated via AI to validate modular mix-and-match styling with the boutique owner at zero studio-shoot cost.
+ These AI-generated images are not real photos of the shop's outfits. They only illustrate the mix-and-match idea. Styling ideas came from Instagram and Pinterest.
 ## 1. Executive Summary
 * **Context:** Advisory product & GTM turnaround for a local festive apparel boutique during Navratri–Diwali 2026.
 * **Core Problem:** Existing rental stock (15 festival outfits worth ~₹9,000) sat idle ~354 days/year (booked only ~11 days annually, earning ~₹20,000/yr) due to shopper aversion to looks already posted on Instagram.
